@@ -4,7 +4,7 @@ Proyek Laravel dalam ZIP ini memakai struktur **12 tabel asli** pada `database/s
 
 ## Jalankan di Windows (VS Code / XAMPP)
 
-1. Ekstrak ZIP, buka folder `servisin` (berisi `artisan` dan `composer.json`).
+1. Download ZIP lalu ekstrak
 2. Siapkan PHP 8.2+, ekstensi `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `xml`, Composer 2, dan MySQL/MariaDB. Hidupkan MySQL XAMPP.
 3. Buat database `servisin` di phpMyAdmin (boleh kosong).
 4. Buka terminal VS Code di folder `servisin`, jalankan `composer install`.
